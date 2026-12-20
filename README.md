@@ -1,16 +1,53 @@
-# React + Vite
+# Employee Management System (EMS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A role-based employee task management application built with React and Tailwind CSS. Administrators can create and assign tasks, while employees use their dashboard to review and update task statuses.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Role-based application flow for admin and employee users.
+- Separate admin and employee dashboard views.
+- Admin dashboard includes task creation and an overview of tasks.
+- Employee dashboard includes task summaries and a task list.
+- Employees can work with assigned tasks and update their task status (accepted, completed, or failed, as described by the project).
+- Component-based UI built with React.
+- Tailwind CSS utility classes for styling.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- Vite
+- Tailwind CSS
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+```bash
+git clone https://github.com/mdk4if/EMS-React.git
+cd EMS-React
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite (normally `http://localhost:5173`).
+
+## Production Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## Notes
+
+This repository is a front-end project. Review the authentication and data-persistence implementation before using it with real employee information or in a production environment.
+
+## Repository
+
+[github.com/mdk4if/EMS-React](https://github.com/mdk4if/EMS-React)
